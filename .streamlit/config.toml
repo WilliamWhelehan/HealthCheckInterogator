@@ -1,0 +1,3 @@
+[server]
+# Set the max upload size in megabytes (Default is 200)
+maxUploadSize = 10000
